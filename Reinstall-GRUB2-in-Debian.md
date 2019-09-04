@@ -38,5 +38,13 @@ The next steps are pretty much the same as you would install Debian. These steps
 * specify domain name (can be omitted)
 
 ### 3. Mount Root-Filesystem
-Once you have setup the rescue mode you have to choose a disk partition in which the root-filesystem should be mounted.
+Once you have setup the rescue mode you have to choose the disk partition determined earlier in which the root-filesystem should be mounted.
 
+### 4. Mount /boot/efi
+To reinstall GRUB you need to mount /boot/efi as well. Therefore the next prompted question must be confirmed by choosing **YES**.
+
+### 5. Reinstall GRUB
+The subsequent menu shows several options. Select **reinstall GRUB**.
+
+Afterwards you have to enter the location where GRUB should be installed.
+![](https://wiki.debianforum.de/Datei:GRUB_Installation.png)
