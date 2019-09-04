@@ -49,3 +49,4 @@ The subsequent menu shows several options. Select **Reinstall GRUB bootloader**.
 Afterwards you have to enter the location where GRUB should be installed. In most cases is installing to MBR the right decision.
 
 ### 6. Reboot
+The installation has been successfully done, now you can reboot your system and eject the bootable USB drive.
