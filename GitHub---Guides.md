@@ -1,4 +1,4 @@
-# Hello World in GitHub
+## Hello World in GitHub
 The following URL links to a website where the first steps in GitHub are described in detail.
 
 ### This Guide covers:
