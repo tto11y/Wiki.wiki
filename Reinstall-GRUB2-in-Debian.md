@@ -9,7 +9,9 @@ In order to solve this problem you need to prepare yourself with a bootable USB 
 
 ## Determine the Root-Partition
 Before you boot from USB you must determine which partition of your disk contains the root-filesystem (/-filesystem). Therefore start your broken computer and wait until it enters the GRUB rescue interface.
-Type **_ls_** and hit **<ENTER>** to list every available partition.
+Type **_ls_** and hit **ENTER** to list every available partition.
+
+The
 
 ## Let's get this fixed
 
