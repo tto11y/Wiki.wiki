@@ -44,7 +44,8 @@ Once you have setup the rescue mode you have to choose the disk partition determ
 To reinstall GRUB you need to mount /boot/efi as well. Therefore the next prompted question must be confirmed by choosing **YES**.
 
 ### 5. Reinstall GRUB
-The subsequent menu shows several options. Select **reinstall GRUB**.
+The subsequent menu shows several options. Select **Reinstall GRUB bootloader**.
 
-Afterwards you have to enter the location where GRUB should be installed.
-* ![Location-to-install](https://wiki.debianforum.de/Datei:GRUB_Installation.png)
+Afterwards you have to enter the location where GRUB should be installed. In most cases is installing to MBR the right decision.
+
+### 6. Reboot
