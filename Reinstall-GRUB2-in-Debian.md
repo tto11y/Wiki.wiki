@@ -47,4 +47,4 @@ To reinstall GRUB you need to mount /boot/efi as well. Therefore the next prompt
 The subsequent menu shows several options. Select **reinstall GRUB**.
 
 Afterwards you have to enter the location where GRUB should be installed.
-![](https://wiki.debianforum.de/Datei:GRUB_Installation.png)
+* ![Location to install](https://wiki.debianforum.de/Datei:GRUB_Installation.png)
