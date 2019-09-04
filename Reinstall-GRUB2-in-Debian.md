@@ -8,10 +8,15 @@ I'm using a laptop which supports dual-boot for about tow or three years until t
 In order to solve this problem you need to prepare yourself with a bootable USB drive which contains Debian. Additionally, you have to configure the BIOS for booting from an external USB drive.
 
 ## Determine the Root-Partition
-Before you boot from USB you must determine which partition of your disk contains the root-filesystem (/-filesystem). Therefore start your broken computer and wait until it enters the GRUB rescue interface.
+Before you boot from USB you must determine which partition of your disk contains the root-filesystem (/-filesystem). Therefore start your broken computer and wait until it enters the **GRUB rescue** interface.
 Type **_ls_** and hit **ENTER** to list every available partition.
 
-The
+![The Output should look similar as this picture](https://mintguide.org/system/186-repair-grub-error-unknown-filesystem-grub-rescue-in-linux-mint-pinguyos.html)
+Newer Partitions may look like this: **(hd0,gptN)** N ... specifies the partition number
+
+To determine the right partition enter the following command for every partition:
+* **ls (hd0,gptN)**
+One partition should output something like **"(hd0,gptN): Filesystem is ext/2/3/4"**
 
 ## Let's get this fixed
 
