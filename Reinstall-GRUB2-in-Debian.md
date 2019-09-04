@@ -4,3 +4,29 @@ It may appear that extensive Updates of Windows override the systems MBR (Master
 
 I'm using a laptop which supports dual-boot for about tow or three years until today. However, I stumbled about this problem several times. That's why I document the process, in case anyone tries to handle the same issues.
 
+## Prerequisites
+In order to solve this problem you need to prepare yourself with a bootable USB drive which contains Debian. Additionally, you have to configure the BIOS for booting from an external USB drive.
+
+## Determine the Root-Partition
+Before you boot from USB you must determine which partition of your disk contains the root-filesystem (/-filesystem). Therefore start your broken computer and wait until it enters the GRUB rescue interface.
+Type **_ls_** and hit **<ENTER>** to list every available partition.
+
+## Let's get this fixed
+
+### 1. Enter Rescue Mode
+When booting from USB there will be a menu displayed where several options are available.
+* choose **Advanced Options**
+Next select:
+* **Graphical Rescue Mode**
+
+### 2. Setup Rescue Mode
+The next steps are pretty much the same as you would install Debian. These steps are listed subsequent:
+* select installer language
+* select location
+* select keyboard layout
+* specify hostname
+* specify domain name (can be omitted)
+
+### 3. Mount Root-Filesystem
+Once you have setup the rescue mode you have to choose a disk partition in which the root-filesystem should be mounted.
+
