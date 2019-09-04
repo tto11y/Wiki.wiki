@@ -1,5 +1,5 @@
 ## Abstract
-Following the reinstallation of a GRUB bootloader is described. This may concern people who are using one disk for dual-boot where one partition runs on Windows and the other on Linux.
+The following document describes a reinstallation of the GRUB bootloader. This may concern people who are using one disk for dual-boot where one partition runs on Windows and the other on Linux.
 It may appear that extensive Updates of Windows override the systems MBR (Master Boot Record) or GPT (GUID Partion Table) in which the GRUB bootloader is located. Once these memory areas are changed, you probably won't be able to boot via GRUB anymore.
 
 I'm using a laptop which supports dual-boot for about tow or three years until today. However, I stumbled about this problem several times. That's why I document the process, in case anyone tries to handle the same issues.
@@ -11,12 +11,14 @@ In order to solve this problem you need to prepare yourself with a bootable USB 
 Before you boot from USB you must determine which partition of your disk contains the root-filesystem (/-filesystem). Therefore start your broken computer and wait until it enters the **GRUB rescue** interface.
 Type **_ls_** and hit **ENTER** to list every available partition.
 
-![The Output should look similar as this picture](https://mintguide.org/system/186-repair-grub-error-unknown-filesystem-grub-rescue-in-linux-mint-pinguyos.html)
+Older partitions may look like this: **(hd0,msdosN)**
+* where N ... specifies the partition number
 
-Newer Partitions may look like this: **(hd0,gptN)** N ... specifies the partition number
+Newer partitions may look like this: **(hd0,gptN)** 
+* where N ... specifies the partition number
 
 To determine the right partition enter the following command for every partition:
-* **ls (hd0,gptN)**
+* **_ls_ (hd0,gptN)**
 One partition should output something like **"(hd0,gptN): Filesystem is ext/2/3/4"**
 
 ## Let's get this fixed
