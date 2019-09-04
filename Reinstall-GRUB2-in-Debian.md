@@ -12,6 +12,7 @@ Before you boot from USB you must determine which partition of your disk contain
 Type **_ls_** and hit **ENTER** to list every available partition.
 
 ![The Output should look similar as this picture](https://mintguide.org/system/186-repair-grub-error-unknown-filesystem-grub-rescue-in-linux-mint-pinguyos.html)
+
 Newer Partitions may look like this: **(hd0,gptN)** N ... specifies the partition number
 
 To determine the right partition enter the following command for every partition:
