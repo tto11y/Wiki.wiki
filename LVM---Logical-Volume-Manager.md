@@ -32,44 +32,44 @@ Logical volumes can easily be shrunk or expanded by adding or removing logical e
 
 ## LVM Terminal Commands - Ubuntu
 pvs
- ==> physical volume show; lists every available physical volume
+* physical volume show; lists every available physical volume
 
 pvcreate /dev/<drive>
-==> creates a physical volume of <drive> which is located in folder /dev/
+* creates a physical volume of <drive> which is located in folder /dev/
 
 pvresize /dev/<drive>
-==> resizes physical volume of <drive> which is located in folder /dev/
+* resizes physical volume of <drive> which is located in folder /dev/
 
 vgs
-==> volume group show; lists every existing volume group
+* volume group show; lists every existing volume group
 
 vgcreate -s <extentSize> <VolumeGroupName> /dev/<drive1> /dev/<drive2> /dev/<driveN>
-==> creates a volume group of listed drives which is segmented into blocks of <extentSize>
+* creates a volume group of listed drives which is segmented into blocks of <extentSize>
 
 lvs
-==> logical volume show; lists every existing logical volume
+* logical volume show; lists every existing logical volume
 
 lvcreate -L <LogicalVolumeSize>G/M -n <LogicalVolumeName> <VolumeGroup>
-==> creates a logical volume called <LogicalVolumeName> of volume group <VolumeGroup> which has a size/length of <LogicalVolumeSize>
+* creates a logical volume called <LogicalVolumeName> of volume group <VolumeGroup> which has a size/length of <LogicalVolumeSize>
 G ... gigabyte GB
 M ... megabyte MB
 
 lvresize -L <size>G/M <VolumeGroup>/<LogicalVolume>
-==> resizes logical volume <LogicalVolume> out of volume group <VolumeGroup> to it's dedicated size/length <size>
+* resizes logical volume <LogicalVolume> out of volume group <VolumeGroup> to it's dedicated size/length <size>
 G ... gigabyte GB
 M ... megabyte MB
 
 lvextend -l+100%FREE /dev/<VolumeGroup>/<LogicalVolume>
-==> extends logical volume <LogicalVolume> of volume group <VolumeGroup> to it's maximum (uses 100% of FREE space)
+* extends logical volume <LogicalVolume> of volume group <VolumeGroup> to it's maximum (uses 100% of FREE space)
 
 lvcreate -L <LogicalVolumeSize>G/M -s -n <LogicalVolumeBackup/Snapshot> /dev/<VolumeGroup>/<LogicalVolume>
-==> creates a backup/snapshot of <LogicalVolume>
+* creates a backup/snapshot of <LogicalVolume>
 G ... gigabyte GB
 M ... megabyte MB
 
 lvcreate -L <LogicalVolumeSize>G -s -n <LogicalVolumeSnapshotName> /dev/<VolumeGroup>/<LogicalVolume>
-==> creates a backup/snapshot of <LogicalVolume> of volume group <VolumeGroup> called <LogicalVolumeSnapshotName> 
---> while creating this backup/snapshot any additional write to the filesystem will be backed up as well
+* creates a backup/snapshot of <LogicalVolume> of volume group <VolumeGroup> called <LogicalVolumeSnapshotName> 
+* while creating this backup/snapshot any additional write to the filesystem will be backed up as well
 
 Use the subsequent link for more information:
 https://www.digitalocean.com/community/tutorials/how-to-use-lvm-to-manage-storage-devices-on-ubuntu-16-04
