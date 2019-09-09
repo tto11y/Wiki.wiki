@@ -44,7 +44,7 @@ Logical volumes can easily be shrunk or expanded by adding or removing logical e
 * volume group show; lists every existing volume group
 
 **vgcreate** -s 'extentSize' 'VolumeGroupName' /dev/'drive1' /dev/'drive2' /dev/'driveN'
-* creates a volume group of listed drives which is segmented into blocks of <extentSize>
+* creates a volume group called 'VolumeGroupName' of listed drives which is segmented into blocks of 'extentSize'
 
 **lvs**
 * logical volume show; lists every existing logical volume
@@ -55,12 +55,12 @@ G ... gigabyte GB
 M ... megabyte MB
 
 **lvresize** -L 'size'G/M 'VolumeGroup'/'LogicalVolume'
-* resizes logical volume 'LogicalVolume' out of volume group 'VolumeGroup' to it's dedicated size/length <size>
+* resizes logical volume 'LogicalVolume' out of volume group 'VolumeGroup' to it's dedicated size/length 'size'
 G ... gigabyte GB
 M ... megabyte MB
 
 **lvextend** -l+100%FREE /dev/'VolumeGroup'/'LogicalVolume'
-* extends logical volume 'LogicalVolume' of volume group <VolumeGroup> to it's maximum (uses 100% of FREE space)
+* extends logical volume 'LogicalVolume' of volume group 'VolumeGroup' to it's maximum (uses 100% of FREE space)
 
 **lvcreate** -L 'LogicalVolumeSize'G/M -s -n 'LogicalVolumeBackup/Snapshot' /dev/'VolumeGroup'/'LogicalVolume'
 * creates a backup/snapshot of 'LogicalVolume'
