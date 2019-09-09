@@ -51,21 +51,21 @@ Logical volumes can easily be shrunk or expanded by adding or removing logical e
 
 **lvcreate** -L 'LogicalVolumeSize'G/M -n 'LogicalVolumeName' 'VolumeGroup'
 * creates a logical volume called 'LogicalVolumeName' of volume group 'VolumeGroup' which has a size/length of 'LogicalVolumeSize'
-G ... gigabyte GB
-M ... megabyte MB
+* G ... gigabyte GB
+* M ... megabyte MB
 
 **lvresize** -L 'size'G/M 'VolumeGroup'/'LogicalVolume'
 * resizes logical volume 'LogicalVolume' out of volume group 'VolumeGroup' to it's dedicated size/length 'size'
-G ... gigabyte GB
-M ... megabyte MB
+* G ... gigabyte GB
+* M ... megabyte MB
 
 **lvextend** -l+100%FREE /dev/'VolumeGroup'/'LogicalVolume'
 * extends logical volume 'LogicalVolume' of volume group 'VolumeGroup' to it's maximum (uses 100% of FREE space)
 
 **lvcreate** -L 'LogicalVolumeSize'G/M -s -n 'LogicalVolumeBackup/Snapshot' /dev/'VolumeGroup'/'LogicalVolume'
 * creates a backup/snapshot of 'LogicalVolume'
-G ... gigabyte GB
-M ... megabyte MB
+* G ... gigabyte GB
+* M ... megabyte MB
 
 **lvcreate** -L 'LogicalVolumeSize'G -s -n 'LogicalVolumeSnapshotName' /dev/'VolumeGroup'/'LogicalVolume'
 * creates a backup/snapshot of 'LogicalVolume' of volume group 'VolumeGroup' called 'LogicalVolumeSnapshotName'
