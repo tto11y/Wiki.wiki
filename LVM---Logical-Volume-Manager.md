@@ -32,7 +32,7 @@ Logical volumes can easily be shrunk or expanded by adding or removing logical e
 
 ## LVM Terminal Commands - Ubuntu
 pvs
-==> physical volume show; lists every available physical volume
+ ==> physical volume show; lists every available physical volume
 
 pvcreate /dev/<drive>
 ==> creates a physical volume of <drive> which is located in folder /dev/
