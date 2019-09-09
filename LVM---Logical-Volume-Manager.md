@@ -31,43 +31,43 @@ Extent size represents the smallest amount of space to be allocated.
 Logical volumes can easily be shrunk or expanded by adding or removing logical extents.
 
 ## LVM Terminal Commands - Ubuntu
-pvs
+**pvs**
 * physical volume show; lists every available physical volume
 
-pvcreate /dev/<drive>
+**pvcreate** /dev/<drive>
 * creates a physical volume of <drive> which is located in folder /dev/
 
-pvresize /dev/<drive>
+**pvresize** /dev/<drive>
 * resizes physical volume of <drive> which is located in folder /dev/
 
-vgs
+**vgs**
 * volume group show; lists every existing volume group
 
-vgcreate -s <extentSize> <VolumeGroupName> /dev/<drive1> /dev/<drive2> /dev/<driveN>
+**vgcreate** -s <extentSize> <VolumeGroupName> /dev/<drive1> /dev/<drive2> /dev/<driveN>
 * creates a volume group of listed drives which is segmented into blocks of <extentSize>
 
-lvs
+**lvs**
 * logical volume show; lists every existing logical volume
 
-lvcreate -L <LogicalVolumeSize>G/M -n <LogicalVolumeName> <VolumeGroup>
+**lvcreate** -L <LogicalVolumeSize>G/M -n <LogicalVolumeName> <VolumeGroup>
 * creates a logical volume called <LogicalVolumeName> of volume group <VolumeGroup> which has a size/length of <LogicalVolumeSize>
 G ... gigabyte GB
 M ... megabyte MB
 
-lvresize -L <size>G/M <VolumeGroup>/<LogicalVolume>
+**lvresize** -L <size>G/M <VolumeGroup>/<LogicalVolume>
 * resizes logical volume <LogicalVolume> out of volume group <VolumeGroup> to it's dedicated size/length <size>
 G ... gigabyte GB
 M ... megabyte MB
 
-lvextend -l+100%FREE /dev/<VolumeGroup>/<LogicalVolume>
+**lvextend** -l+100%FREE /dev/<VolumeGroup>/<LogicalVolume>
 * extends logical volume <LogicalVolume> of volume group <VolumeGroup> to it's maximum (uses 100% of FREE space)
 
-lvcreate -L <LogicalVolumeSize>G/M -s -n <LogicalVolumeBackup/Snapshot> /dev/<VolumeGroup>/<LogicalVolume>
+**lvcreate** -L <LogicalVolumeSize>G/M -s -n <LogicalVolumeBackup/Snapshot> /dev/<VolumeGroup>/<LogicalVolume>
 * creates a backup/snapshot of <LogicalVolume>
 G ... gigabyte GB
 M ... megabyte MB
 
-lvcreate -L <LogicalVolumeSize>G -s -n <LogicalVolumeSnapshotName> /dev/<VolumeGroup>/<LogicalVolume>
+**lvcreate** -L <LogicalVolumeSize>G -s -n <LogicalVolumeSnapshotName> /dev/<VolumeGroup>/<LogicalVolume>
 * creates a backup/snapshot of <LogicalVolume> of volume group <VolumeGroup> called <LogicalVolumeSnapshotName> 
 * while creating this backup/snapshot any additional write to the filesystem will be backed up as well
 
