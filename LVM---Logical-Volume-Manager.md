@@ -34,8 +34,10 @@ Logical volumes can easily be shrunk or expanded by adding or removing logical e
 **pvs**
 * physical volume show; lists every available physical volume
 
+
 **pvcreate** /dev/'drive'
 * creates a physical volume of 'drive' which is located in folder /dev/
+
 
 **pvresize** /dev/'drive'
 * resizes physical volume of 'drive' which is located in folder /dev/
