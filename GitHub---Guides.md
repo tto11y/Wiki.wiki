@@ -10,7 +10,7 @@ The following URL links to a website where first steps in GitHub are described i
 
 https://guides.github.com/activities/hello-world/
 ***
-## Configure git locally for convenient version control
+## Configure Git locally for convenient Version Control
 
 This guide includes:
 * a hyperlink which directs you to GitHub's website
@@ -23,7 +23,7 @@ This guide covers:
 
 https://kbroman.org/github_tutorial/pages/first_time.html
 ***
-## Start a new git repository
+## Start a new Git Repository
 
 ### This guide covers:
 * creating a completely new repository
