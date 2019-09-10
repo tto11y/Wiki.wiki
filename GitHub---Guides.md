@@ -10,6 +10,18 @@ The following URL links to a website where first steps in GitHub are described i
 
 https://guides.github.com/activities/hello-world/
 ***
+## Connect to GitHub via SSH
+
+This guide covers:
+* general information about SSH connections
+* checking for existing SSH connections
+* generating a SSH key
+* adding new SSH key to GitHub account
+* testing the established connection
+* working with SSH key passphrases
+
+https://help.github.com/en/articles/connecting-to-github-with-ssh
+***
 ## Configure Git locally for convenient Version Control
 
 This guide includes:
