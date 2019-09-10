@@ -37,10 +37,26 @@ https://kbroman.org/github_tutorial/pages/first_time.html
 ***
 ## Start a new Git Repository
 
-### This guide covers:
+This guide covers:
 * creating a completely new repository
 * creating a new repository for an existing project
 * linking a project to your GitHub repository
 
 https://kbroman.org/github_tutorial/pages/init.html
+***
+## Add existing Project to GitHub Repository
+...
+https://help.github.com/en/articles/adding-an-existing-project-to-github-using-the-command-line
+***
+## Remote Repositories: Clone, Fetch, Merge and Pull
+...
+https://help.github.com/en/articles/adding-an-existing-project-to-github-using-the-command-line
+***
+## Remove link to a remote Repository from your local Folder
+...
+https://help.github.com/en/articles/removing-a-remote
+***
+## Delete a Repository
+...
+https://help.github.com/en/articles/deleting-a-repository
 ***
