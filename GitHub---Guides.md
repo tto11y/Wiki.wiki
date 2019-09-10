@@ -2,22 +2,33 @@
 The following URL links to a website where first steps in GitHub are described in detail.
 
 ### This Guide covers:
-* create a repository
-* create a branch
-* make and commit changes
-* open a pull request
-* merge a pull request
+* creating a repository
+* creating a branch
+* making and commiting changes
+* opening a pull request
+* merging a pull request
 
 https://guides.github.com/activities/hello-world/
+***
+## Configure git locally for convenient version control
 
+This guide includes:
+* a hyperlink which directs you to GitHub's website
+* a download link for local use of git
+
+This guide covers:
+* configuring git credentials in terminal
+* creating a public RSA-key for communication via SSH
+* checking if your approaches worked
+
+https://kbroman.org/github_tutorial/pages/first_time.html
 ***
 ## Start a new git repository
 
 ### This guide covers:
-* create a completely new repository
-* create a new repository for an existing project
-* link project to your GitHub repository
+* creating a completely new repository
+* creating a new repository for an existing project
+* linking a project to your GitHub repository
 
 https://kbroman.org/github_tutorial/pages/init.html
-
 ***
