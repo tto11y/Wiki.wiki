@@ -22,7 +22,7 @@ This guide covers:
 
 https://help.github.com/en/articles/connecting-to-github-with-ssh
 ***
-## Configure Git locally for convenient Version Control
+ Configure Git locally for convenient Version Control
 
 This guide includes:
 * a hyperlink which directs you to GitHub's website
@@ -35,7 +35,7 @@ This guide covers:
 
 https://kbroman.org/github_tutorial/pages/first_time.html
 ***
-## Start a new Git Repository
+ Start a new Git Repository
 
 This guide covers:
 * creating a completely new repository
