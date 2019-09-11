@@ -1,7 +1,7 @@
 ## Hello World in GitHub
 The following URL links to a website where first steps in GitHub are described in detail.
 
-### This Guide covers:
+This Guide covers:
 * creating a repository
 * creating a branch
 * making and commiting changes
@@ -44,19 +44,39 @@ This guide covers:
 
 https://kbroman.org/github_tutorial/pages/init.html
 ***
-## Add existing Project to GitHub Repository
-...
+## Add existing Project to GitHub Repository via Terminal
+
+This guide covers:
+* creating a new repository
+* initialising a local project folder for GitHub
+* adding files to the repository
+* making a commit
+* linking local project folder to a remote GitHub repository
+* pushing changes
+
 https://help.github.com/en/articles/adding-an-existing-project-to-github-using-the-command-line
 ***
 ## Remote Repositories: Clone, Fetch, Merge and Pull
-...
-https://help.github.com/en/articles/adding-an-existing-project-to-github-using-the-command-line
+
+This guide covers:
+* cloning a remote repository
+* fetching altered files
+* merging branches
+* pulling from a remote repository
+
+https://help.github.com/en/articles/getting-changes-from-a-remote-repository
 ***
-## Remove link to a remote Repository from your local Folder
-...
+## Remove remote Repository from local Project Folder
+
+This guide covers:
+* removing a remote URL (repo) from local folder
+
 https://help.github.com/en/articles/removing-a-remote
 ***
 ## Delete a Repository
-...
+
+This guide covers:
+* deleting a repository in GitHub
+
 https://help.github.com/en/articles/deleting-a-repository
 ***
