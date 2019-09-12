@@ -1,0 +1,28 @@
+## Add a remote Repository to a Project
+The following link directs you to a website with a detailed description for adding a remote repository in Visual Studio.
+
+This guide covers:
+* creating a local repository
+* commiting first alterations
+* syncing with remote repository
+* (creating a remote repository)
+* pushing to remote repository
+* an overview about local/remote repository
+* an example for creating a new project
+
+https://www.c-sharpcorner.com/article/how-to-configure-git-version-control-in-visual-studio-team-explorer-step-by-step/
+***
+## Visual Studio Solution: add a Project
+
+This guide covers:
+* adding an existing project to a solution
+
+https://docs.microsoft.com/en-us/sql/ssms/solution/add-an-existing-project-to-a-solution?view=sql-server-2017
+***
+## Visual Studio Solution: set several startup Projects
+
+This guide covers:
+* setting more projects within a solution as startup projects
+
+https://docs.microsoft.com/en-us/visualstudio/ide/how-to-set-multiple-startup-projects?view=vs-2019
+***
