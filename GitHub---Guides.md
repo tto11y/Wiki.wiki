@@ -22,7 +22,7 @@ This guide covers:
 
 https://help.github.com/en/articles/connecting-to-github-with-ssh
 ***
- Configure Git locally for convenient Version Control
+## Configure Git locally for convenient Version Control
 
 This guide includes:
 * a hyperlink which directs you to GitHub's website
