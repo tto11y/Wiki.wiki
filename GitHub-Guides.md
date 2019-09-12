@@ -29,7 +29,7 @@ This guide includes:
 * a download link for local use of git
 
 This guide covers:
-* configuring git credentials in terminal
+* _configuring git credentials in terminal_
 * creating a public RSA-key for communication via SSH
 * checking if your approaches worked
 
