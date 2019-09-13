@@ -26,3 +26,12 @@ This guide covers:
 
 https://docs.microsoft.com/en-us/visualstudio/ide/how-to-set-multiple-startup-projects?view=vs-2019
 ***
+## VisualMicro for Arduino Development
+
+This guide covers:
+* downloading and installing VS Micro
+* configuring the installation
+* creating a project in VS Micro
+
+https://maker.pro/arduino/tutorial/how-to-use-visual-studio-for-arduino-development
+***
