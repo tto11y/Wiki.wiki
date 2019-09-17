@@ -37,4 +37,9 @@ This guide covers:
 * debugging
 
 https://maker.pro/arduino/tutorial/how-to-use-visual-studio-for-arduino-development
+
+### VisualMicro Manual Guide
+By clicking the subsequent link, you will find a manual for the VisualMicro plug in.
+
+https://www.visualmicro.com/page/Arduino-Library-Manager.aspx
 ***
