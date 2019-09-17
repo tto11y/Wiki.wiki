@@ -26,6 +26,13 @@ This guide covers:
 
 https://docs.microsoft.com/en-us/visualstudio/ide/how-to-set-multiple-startup-projects?view=vs-2019
 ***
+## Visual Studio Project: install and add package
+
+This guide covers:
+* installing and adding a new package via NuGet
+
+https://docs.microsoft.com/en-us/nuget/quickstart/install-and-use-a-package-in-visual-studio
+***
 ## VisualMicro for Arduino Development
 
 This guide covers:
