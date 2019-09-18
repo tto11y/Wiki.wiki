@@ -8,7 +8,7 @@ This Guide covers:
 * opening a pull request
 * merging a pull request
 
-https://guides.github.com/activities/hello-world/
+[Feel free to check it out](https://guides.github.com/activities/hello-world/)
 ***
 ## Connect to GitHub via SSH
 
@@ -20,7 +20,7 @@ This guide covers:
 * testing the established connection
 * working with SSH key passphrases
 
-https://help.github.com/en/articles/connecting-to-github-with-ssh
+[Feel free to check it out](https://help.github.com/en/articles/connecting-to-github-with-ssh)
 ***
 ## Configure Git locally for convenient Version Control
 
@@ -33,7 +33,7 @@ This guide covers:
 * creating a public RSA-key for communication via SSH
 * checking if your approaches worked
 
-https://kbroman.org/github_tutorial/pages/first_time.html
+[Feel free to check it out](https://kbroman.org/github_tutorial/pages/first_time.html)
 ***
  Start a new Git Repository
 
@@ -42,7 +42,7 @@ This guide covers:
 * creating a new repository for an existing project
 * linking a project to your GitHub repository
 
-https://kbroman.org/github_tutorial/pages/init.html
+[Feel free to check it out](https://kbroman.org/github_tutorial/pages/init.html)
 ***
 ## Add existing Project to GitHub Repository via Terminal
 
@@ -54,7 +54,7 @@ This guide covers:
 * linking local project folder to a remote GitHub repository
 * pushing changes
 
-https://help.github.com/en/articles/adding-an-existing-project-to-github-using-the-command-line
+[Feel free to check it out](https://help.github.com/en/articles/adding-an-existing-project-to-github-using-the-command-line)
 ***
 ## Remote Repositories: Clone, Fetch, Merge and Pull
 
@@ -64,21 +64,21 @@ This guide covers:
 * merging branches
 * pulling from a remote repository
 
-https://help.github.com/en/articles/getting-changes-from-a-remote-repository
+[Feel free to check it out](https://help.github.com/en/articles/getting-changes-from-a-remote-repository)
 ***
 ## Remove remote Repository from local Project Folder
 
 This guide covers:
 * removing a remote URL (repo) from local folder
 
-https://help.github.com/en/articles/removing-a-remote
+[Feel free to check it out](https://help.github.com/en/articles/removing-a-remote)
 ***
 ## Delete a Repository
 
 This guide covers:
 * deleting a repository in GitHub
 
-https://help.github.com/en/articles/deleting-a-repository
+[Feel free to check it out](https://help.github.com/en/articles/deleting-a-repository)
 ***
 ## Tutorial for Markdown
 
@@ -88,7 +88,7 @@ This guide covers:
 * different syntax in Mardown
 * Markdown especially for GitHub
 
-https://guides.github.com/features/mastering-markdown/
+[Feel free to check it out](https://guides.github.com/features/mastering-markdown/)
 ***
 ## Create a Website with predesigned Themes
 
@@ -99,7 +99,7 @@ This guide covers:
 * commiting your website
 * making changes
 
-https://guides.github.com/features/pages/?utm_source=onboarding-series&utm_medium=email&utm_content=week3&utm_campaign=int
+[Feel free to check it out](https://guides.github.com/features/pages/?utm_source=onboarding-series&utm_medium=email&utm_content=week3&utm_campaign=int)
 ***
 ## Create a more customized Website
 
@@ -113,7 +113,7 @@ This guide covers:
 * content and templates
 * using styles
 
-https://github.com/github/personal-website
+[Feel free to check it out](https://github.com/github/personal-website)
 ***
 ## Contributing to Open-Source
 
@@ -125,6 +125,6 @@ This guide covers:
 * submitting a contribution
 * causes of contributions
 
-https://opensource.guide/how-to-contribute/
+[Feel free to check it out](https://opensource.guide/how-to-contribute/)
 ***
 
