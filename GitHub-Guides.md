@@ -90,7 +90,7 @@ This guide covers:
 
 https://guides.github.com/features/mastering-markdown/
 ***
-## Create a Website
+## Create a Website with predesigned Themes
 
 This guide covers:
 * creating a repository from where you host your website
@@ -100,6 +100,20 @@ This guide covers:
 * making changes
 
 https://guides.github.com/features/pages/?utm_source=onboarding-series&utm_medium=email&utm_content=week3&utm_campaign=int
+***
+## Create a more customized Website
+
+This guide covers:
+* forking the personal-website repository
+* installing the repository locally
+* information about publishing your website
+* customizing your personal website
+* adding additional pages
+* adding blog posts
+* content and templates
+* using styles
+
+https://github.com/github/personal-website
 ***
 ## Contributing to Open-Source
 
