@@ -1,3 +1,16 @@
+## Contents
+* [Hello World in GitHub](https://github.com/cleanCoder1999/Wiki/wiki/GitHub-Guides#hello-world-in-github)
+* [Connect to GitHub via SSH](https://github.com/cleanCoder1999/Wiki/wiki/GitHub-Guides#connect-to-github-via-ssh)
+* [Configure Git locally for convenient Version Control](https://github.com/cleanCoder1999/Wiki/wiki/GitHub-Guides#add-existing-project-to-github-repository-via-terminal)
+* [Remote Repositories: Clone, Fetch, Merge and Pull](https://github.com/cleanCoder1999/Wiki/wiki/GitHub-Guides#remote-repositories-clone-fetch-merge-and-pull)
+* [Remove remote Repository from local Project Folder](https://github.com/cleanCoder1999/Wiki/wiki/GitHub-Guides#remove-remote-repository-from-local-project-folder)
+* [https://github.com/cleanCoder1999/Wiki/wiki/GitHub-Guides#delete-a-repository)
+* (Tutorial for Markdown)[https://github.com/cleanCoder1999/Wiki/wiki/GitHub-Guides#tutorial-for-markdown]
+* (Create a Website with predesigned Themes)[https://github.com/cleanCoder1999/Wiki/wiki/GitHub-Guides#create-a-website-with-predesigned-themes]
+* (Create a more customized Website)[https://github.com/cleanCoder1999/Wiki/wiki/GitHub-Guides#create-a-more-customized-website]
+* (Contributing to Open-Source)[https://github.com/cleanCoder1999/Wiki/wiki/GitHub-Guides#contributing-to-open-source]
+
+***
 ## Hello World in GitHub
 The following URL links to a website where first steps in GitHub are described in detail.
 
