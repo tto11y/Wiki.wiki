@@ -80,3 +80,37 @@ This guide covers:
 
 https://help.github.com/en/articles/deleting-a-repository
 ***
+## Tutorial for Markdown
+
+This guide covers:
+* an explanation about Markdown
+* some examples
+* different syntax in Mardown
+* Markdown especially for GitHub
+
+https://guides.github.com/features/mastering-markdown/
+***
+## Create a Website
+
+This guide covers:
+* creating a repository from where you host your website
+* selecting a theme which meets your requirements
+* adding personal content
+* commiting your website
+* making changes
+
+https://guides.github.com/features/pages/?utm_source=onboarding-series&utm_medium=email&utm_content=week3&utm_campaign=int
+***
+## Contributing to Open-Source
+
+This guide covers:
+* reasons for contributing to open source
+* what contributing really is
+* orienting to a new project
+* finding the right project for yourself
+* submitting a contribution
+* causes of contributions
+
+https://opensource.guide/how-to-contribute/
+***
+
